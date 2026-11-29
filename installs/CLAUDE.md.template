@@ -1,0 +1,13 @@
+# Codestruction
+
+This repo is built with codestruction.
+
+- Profile: <path to projects/<repo>/profile.md>
+- Current stage: read <path to projects/<repo>/state.md>
+
+Before any change:
+1. Read the profile and the current stage's four files.
+2. List the files you will create and update, and wait for confirmation.
+3. Follow the directive you were given and nothing beyond it.
+
+Never weaken authorization or governance to make work pass. Never merge without explicit approval.
